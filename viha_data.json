@@ -1,0 +1,45 @@
+{
+  "hospital_info": {
+    "name": "Viha Care Hospital",
+    "contact": "9493377718",
+    "address": "Plot No. 22, Hi-Tech City, Hyderabad"
+  },
+  "doctors": [
+    {
+      "name": "Dr. Arjun Mehta",
+      "specialization": "Cardiology",
+      "experience": "12 years",
+      "availability": "Mon - Sat, 9 AM - 5 PM"
+    },
+    {
+      "name": "Dr. Sneha Iyer",
+      "specialization": "Orthopaedics",
+      "experience": "10 years",
+      "availability": "Mon - Fri, 10 AM - 6 PM"
+    },
+    {
+      "name": "Dr. Ravi Kumar",
+      "specialization": "Neurology",
+      "experience": "15 years",
+      "availability": "Mon - Sat, 11 AM - 4 PM"
+    }
+  ],
+  "patients": [
+    {
+      "name": "Priya Sharma",
+      "disease": "Cardiac Surgery",
+      "treated_by": "Dr. Arjun Mehta"
+    },
+    {
+      "name": "Amit Verma",
+      "disease": "Knee Replacement",
+      "treated_by": "Dr. Sneha Iyer"
+    },
+    {
+      "name": "Kiran Reddy",
+      "disease": "Migraine",
+      "treated_by": "Dr. Ravi Kumar"
+    }
+  ],
+  "departments": ["Cardiology", "Orthopaedics", "Neurology", "General Medicine", "Pediatrics"]
+}
